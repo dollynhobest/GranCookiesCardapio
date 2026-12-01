@@ -382,7 +382,19 @@ const CARDAPIO = [
     estoque: 09,
     disponivel: true
  },
-    
+
+  {
+    id: "granshake",
+    categoria: "bebidas",
+    nome: "GranShake de Nutella",
+    imagem: "",
+    descricao: "Milkshake com base de sorvete de flocos e Nutella, Leite gelado e leite consensado, aprox. 500 ml",
+    preco: 22.50,
+    estoque: 09,
+    disponivel: true
+ 
+  },
+  
   // MODELO DE BEBIDA COM ADICIONAIS (copie para dentro de CARDAPIO e retire os comentários).
   // ATENÇÃO: este modelo está comentado e NÃO aparece no site até ser copiado para fora do comentário.
   // Os preços abaixo são exemplos: substitua pelos valores reais do seu cardápio.
