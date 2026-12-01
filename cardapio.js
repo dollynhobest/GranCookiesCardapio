@@ -377,8 +377,8 @@ const CARDAPIO = [
     categoria: "bebidas",
     nome: "GranShake de Morango",
     imagem: "",
-    descricao: "Milk shake com base de sorvete de flocos, com morango e baunilha, aprox. 500 ml",
-    preco: 18.50,
+    descricao: "Milkshake com base de sorvete de flocos com baunilha, com morangos congelados e leite consensado, aprox. 500 ml",
+    preco: 20.50,
     estoque: 09,
     disponivel: true
  },
