@@ -163,3 +163,107 @@ body.intro-active{overflow:hidden}
   .add-custom{padding:9px 10px;font-size:10px}
   .product-action-custom{gap:6px}
 }
+
+
+/* Estoque individual dos cookies */
+.stock-status{
+  margin-top:6px;
+  color:var(--muted);
+  font-size:11px;
+  font-weight:700;
+}
+.stock-status.stock-low{
+  display:inline-flex;
+  align-items:center;
+  padding:5px 8px;
+  border-radius:7px;
+  background:#fff0dc;
+  color:#9a4d12;
+  font-weight:900;
+}
+
+/* Aviso configurável de tempo de preparo */
+.prep-time-notice{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:10px 0 16px;
+  padding:11px 13px;
+  border:1px solid #e8d8c6;
+  border-radius:12px;
+  background:#f7eee4;
+  color:var(--brown);
+}
+.prep-time-icon{font-size:20px;line-height:1}
+.prep-time-notice span:last-child{display:flex;flex-direction:column;gap:2px}
+.prep-time-notice strong{font-size:12px;font-weight:900}
+.prep-time-notice small{font-size:11px;color:#765f4e}
+
+
+/* ==========================================================
+   EDIÇÃO DE NATAL GRAN COOKIES
+   Camada visual sazonal: mantém o funcionamento e os dados
+   do cardápio, carrinho e checkout originais.
+   ========================================================== */
+:root{
+  --brown:#173c2d;
+  --brown2:#24533d;
+  --cream:#fffaf1;
+  --cream2:#f4ead8;
+  --gold:#e9bd70;
+  --text:#2d2118;
+  --muted:#807064;
+  --line:#eadcc9;
+}
+body{background:#f1e9dc}
+.app{background:var(--cream)}
+.top.christmas-top{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:
+    radial-gradient(circle at 8% 8%,#ffffff20 0 2px,transparent 3px),
+    radial-gradient(circle at 88% 20%,#ffffff20 0 2px,transparent 3px),
+    linear-gradient(145deg,#102e23 0%,#1c4935 58%,#702d25 150%);
+  border-radius:0 0 27px 27px;
+  border-bottom:4px solid #d8ad65;
+  box-shadow:0 8px 22px #183b2c20;
+}
+.christmas-top:before,.christmas-top:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;
+  width:190px;height:190px;border:1px solid #f1d49a25;
+}
+.christmas-top:before{right:-105px;top:20px;box-shadow:0 0 0 13px #f1d49a0a,0 0 0 27px #f1d49a08}
+.christmas-top:after{left:-135px;bottom:-135px;box-shadow:0 0 0 14px #f1d49a0a,0 0 0 29px #f1d49a08}
+.christmas-kicker{
+  display:inline-flex;align-items:center;gap:7px;margin-bottom:13px;
+  padding:6px 10px;border:1px solid #e9bd7070;border-radius:999px;
+  color:#f5d99f;background:#ffffff0d;font-size:9px;font-weight:900;
+  letter-spacing:1.5px;
+}
+.brand span{color:#efc779}
+.hero h1{color:#fff8ed}
+.hero p{color:#e3d8c8}
+.section-title h2{color:#173c2d}
+.category-chip{border-color:#d9cbb8;background:#fffdf8}
+.category-chip:active{background:#e9f0e8}
+.category-chip:focus-visible,.qty button:focus-visible{outline:2px solid #b58a4b;outline-offset:2px}
+.card{border-color:#eadfce;box-shadow:0 5px 17px #31513b0d}
+.product-photo{background:#f3eadb;border-color:#eadcc9}
+.add-custom,.cartbtn,.primary{background:linear-gradient(135deg,#1b4935,#123526);box-shadow:0 3px 9px #143b2b20}
+.add-custom:active,.cartbtn:active,.primary:active{filter:brightness(1.12)}
+.bottom{background:#fffaf1ed;border-top-color:#e7d7c2}
+.prep-time-notice{background:#edf3e9;border-color:#d5e2d0;color:#214b35}
+.prep-time-notice small{color:#657b66}
+.home-promo{background:linear-gradient(135deg,#edf4e8,#f8f0dc);border-color:#d6e2cc;color:#315c3c}
+.free-delivery{background:#edf4e8;color:#315c3c}
+.badge.sold{background:#f8e4df;color:#963f34}
+.stock-status.stock-low{background:#fff0d9;color:#94601f}
+.intro-splash{background:radial-gradient(circle at 50% 35%,#28543d,#10291f 75%);}
+.intro-splash:before{
+  content:"✦  ✧  ✦  ✧  ✦";position:absolute;top:12%;left:0;right:0;
+  color:#e9bd70a8;text-align:center;letter-spacing:18px;font-size:17px;
+}
+.intro-splash:after{
+  content:"FELIZ NATAL";position:absolute;bottom:12%;left:0;right:0;
+  color:#f0d7a4;font-size:10px;font-weight:900;letter-spacing:5px;text-align:center;
+}
+@media (max-width:380px){.christmas-kicker{font-size:8px;letter-spacing:1.2px}}

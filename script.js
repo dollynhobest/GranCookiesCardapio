@@ -80,6 +80,14 @@ function esc(s){
   }[m]));
 }
 
+function renderTempoPreparo(){
+  const box = document.getElementById("prepTimeNotice");
+  if(!box) return;
+
+  const minutos = Math.max(1, Number(CONFIGURACAO_PEDIDO?.tempoPreparoMinutos) || 40);
+  box.innerHTML = `<span class="prep-time-icon">⏱️</span><span><strong>Tempo de preparo</strong><small>Aproximadamente ${minutos} minutos</small></span>`;
+}
+
 function renderHomePromo(){
   const box = document.getElementById("homePromo");
   if(!box) return;
@@ -245,6 +253,13 @@ function criarCardProduto(p){
       </div>`;
 
   const precoLabel = temPersonalizacao ? `A partir de ${money(p.preco)}` : money(p.preco);
+  const ehCookie = (p.categoria || CATEGORIAS[0]?.id) === "cookies";
+  const estoqueRestante = Math.max(0, limiteEstoque(p) - qtd);
+  const estoqueHtml = ehCookie && limiteEstoque(p) > 0
+    ? (estoqueRestante <= 3
+        ? `<div class="stock-status stock-low">🔥 ${estoqueRestante > 0 ? `Últimas ${estoqueRestante} ${estoqueRestante === 1 ? "unidade" : "unidades"}!` : "Estoque todo no seu pedido"}</div>`
+        : `<div class="stock-status">${estoqueRestante} disponíveis</div>`)
+    : "";
   let acao;
   if(sold){
     acao = '<span class="badge sold">ESGOTADO</span>';
@@ -276,6 +291,7 @@ function criarCardProduto(p){
         <h3>${esc(p.nome)}</h3>
         <div class="desc">${esc(p.descricao)}</div>
         <div class="price">${precoLabel}</div>
+        ${estoqueHtml}
       </div>
     </div>
     <div class="row">
@@ -648,4 +664,5 @@ setMode("Entrega");
 setPayment("Pix");
 setSchool(false);
 renderHomePromo();
+renderTempoPreparo();
 render();
