@@ -36,10 +36,18 @@ const CATEGORIAS = [
 // ==========================================================
 const CONFIGURACAO_MUSICA = {
   arquivo: "audio/minha-musica.mp3",
-  volumeInicial: 0.28,
+  volumeInicial: 0.08,
   repetir: true,
   tentarAutoplay: true,
   iniciarAposInteracao: true
+};
+
+// ==========================================================
+// TEMPO DE PREPARO DO PEDIDO
+// Altere apenas o número abaixo quando quiser atualizar o aviso.
+// ==========================================================
+const CONFIGURACAO_PEDIDO = {
+  tempoPreparoMinutos: 40
 };
 
 const CARDAPIO = [
@@ -367,12 +375,12 @@ const CARDAPIO = [
   {
     id: "granshake",
     categoria: "bebidas",
-    nome: "GranShake de Nutella",
+    nome: "GranShake de Morango",
     imagem: "",
-    descricao: "Milk shake com base de baunilha e nutella, aprox. 500 ml",
+    descricao: "Milk shake com base de sorvete de flocos, com morango e baunilha, aprox. 500 ml",
     preco: 18.50,
     estoque: 09,
-    disponivel: false
+    disponivel: true
  },
     
   // MODELO DE BEBIDA COM ADICIONAIS (copie para dentro de CARDAPIO e retire os comentários).
