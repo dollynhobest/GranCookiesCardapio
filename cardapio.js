@@ -133,7 +133,7 @@ const CARDAPIO = [
     imagem: "imagens/Smores.png",
     descricao: "Massa amanteigada com chocolate ao leite, biscoito amanteigado e marshmallow artesanal (aprox. 120g)",
     preco: 14.50,
-    estoque: 04,
+    estoque: 02,
     disponivel: true
   },
 
@@ -144,7 +144,7 @@ const CARDAPIO = [
     imagem: "imagens/AlpinoBlack.png",
     descricao: "Massa especial de chocolate em pó e cacau black com pedaços de chocolate Alpino, recheada com Blend de chocolates nobre branco e ao leite (aprox. 120g, 90g de massa, 30g de chocolates branco e ao leite)",
     preco: 15.50,
-    estoque: 09,
+    estoque: 06,
     disponivel: true
   },
 
@@ -221,7 +221,7 @@ const CARDAPIO = [
     imagem: "imagens/Granmaltine.png",
     descricao: "Massa aerada com chocolate ao leite e muito Ovomaltine Cremoso (Aprox. 30g Ovomaltine Cremoso, 90g Massa)",
     preco: 15.50,
-    estoque: 02,
+    estoque: 04,
     disponivel: true
   },
     
@@ -232,8 +232,8 @@ const CARDAPIO = [
     imagem: "imagens/NinhocomNutella.png",
     descricao: "Massa com chocolate branco e chocolate ao leite, recheada com brigadeiro artesanal de Ninho e Nutella, decorado com coberturas de chocolate branco e blend (aprox. 15g de Brigadeiro de Ninho e 15g de Nutella, 90g de Massa; Decoração com aprox. 15g de Coberturas)",
     preco: 16.50,
-    estoque: 09,
-    disponivel: true
+    estoque: 06,
+    disponivel: false
   },
     
   {
@@ -273,11 +273,11 @@ const CARDAPIO = [
     id: "caramel-lotus",
     categoria: "cookies",
     nome: "Caramel Lotus",
-    imagem: "",
+    imagem: "imagens/CaramelLotus.png",
     descricao: "Massa especial com manteiga clarificada e com chocolate branco, recheado com creme de Biscoito Lotus e ganache de caramelo e finalizado com um biscoito Lotus (Aprox. 90g de massa, 10g de creme de Biscoito Lotus, 10g de ganache de caramelo)",
     preco: 15.50,
     estoque: 03,
-    disponivel: false
+    disponivel: true
  },
 
   {
@@ -373,10 +373,10 @@ const CARDAPIO = [
   },
 
   {
-    id: "granshake",
+    id: "granshake-morango",
     categoria: "bebidas",
     nome: "GranShake de Morango",
-    imagem: "",
+    imagem: "imagens/GSMorango.png",
     descricao: "Milkshake com base de sorvete de flocos com baunilha, com morangos congelados e leite consensado, aprox. 500 ml",
     preco: 20.50,
     estoque: 09,
@@ -384,10 +384,10 @@ const CARDAPIO = [
  },
 
   {
-    id: "granshake",
+    id: "granshake-nutella",
     categoria: "bebidas",
     nome: "GranShake de Nutella",
-    imagem: "",
+    imagem: "GSNutella",
     descricao: "Milkshake com base de sorvete de flocos e Nutella, Leite gelado e leite consensado, aprox. 500 ml",
     preco: 22.50,
     estoque: 09,
