@@ -387,7 +387,7 @@ const CARDAPIO = [
     id: "granshake-nutella",
     categoria: "bebidas",
     nome: "GranShake de Nutella",
-    imagem: "GSNutella",
+    imagem: "imagens/GSNutella.png",
     descricao: "Milkshake com base de sorvete de flocos e Nutella, Leite gelado e leite consensado, aprox. 500 ml",
     preco: 22.50,
     estoque: 09,
