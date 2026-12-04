@@ -58,7 +58,7 @@ const CARDAPIO = [
     descricao: "Massa especial Black com bastante chocolate ao leite, recheado com creme de avelã e avelãs tostadas laminadas, finalizado com um Ferrero Rocher no topo (aprox. 90g Massa e 30g Creme de Avelã)",
     preco: 19.50,
     estoque: 01,
-    disponivel: true
+    disponivel: false
   },
 
     {
@@ -298,7 +298,7 @@ const CARDAPIO = [
     imagem: "imagens/MMs.png",
     descricao: "Massa amanteigada com chocolate blend e chocolate M&M's (Aprox. 120g)",
     preco: 14.50,
-    estoque: 03,
+    estoque: 01,
     disponivel: true
  },
 
