@@ -134,7 +134,7 @@ const CARDAPIO = [
     descricao: "Massa amanteigada com chocolate ao leite, biscoito amanteigado e marshmallow artesanal (aprox. 120g)",
     preco: 14.50,
     estoque: 02,
-    disponivel: true
+    disponivel: false
   },
 
   {
