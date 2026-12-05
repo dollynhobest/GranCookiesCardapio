@@ -221,7 +221,7 @@ const CARDAPIO = [
     imagem: "imagens/Granmaltine.png",
     descricao: "Massa aerada com chocolate ao leite e muito Ovomaltine Cremoso (Aprox. 30g Ovomaltine Cremoso, 90g Massa)",
     preco: 15.50,
-    estoque: 04,
+    estoque: 03,
     disponivel: true
   },
     
@@ -232,7 +232,7 @@ const CARDAPIO = [
     imagem: "imagens/NinhocomNutella.png",
     descricao: "Massa com chocolate branco e chocolate ao leite, recheada com brigadeiro artesanal de Ninho e Nutella, decorado com coberturas de chocolate branco e blend (aprox. 15g de Brigadeiro de Ninho e 15g de Nutella, 90g de Massa; Decoração com aprox. 15g de Coberturas)",
     preco: 16.50,
-    estoque: 06,
+    estoque: 04,
     disponivel: true
   },
     
@@ -276,7 +276,7 @@ const CARDAPIO = [
     imagem: "imagens/CaramelLotus.png",
     descricao: "Massa especial com manteiga clarificada e com chocolate branco, recheado com creme de Biscoito Lotus e ganache de caramelo e finalizado com um biscoito Lotus (Aprox. 90g de massa, 10g de creme de Biscoito Lotus, 10g de ganache de caramelo)",
     preco: 15.50,
-    estoque: 03,
+    estoque: 02,
     disponivel: true
  },
 
