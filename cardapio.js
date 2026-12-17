@@ -66,9 +66,9 @@ const CARDAPIO = [
     nome: "Halloween (PROMOÇÃO)",
     imagem: "",
     descricao: "Massa de coloração Violeta com gotas de chocolate ao leite nobre, recheada com uma ganache de chocolate branco e um pouquinho de doce de abóbora.", 
-    preco: 8.00,
-    estoque: 01,
-    disponivel: false
+    preco: 11.00,
+    estoque: 06,
+    disponivel: true
   },
   
   {
@@ -144,7 +144,7 @@ const CARDAPIO = [
     imagem: "imagens/AlpinoBlack.png",
     descricao: "Massa especial de chocolate em pó e cacau black com pedaços de chocolate Alpino, recheada com Blend de chocolates nobre branco e ao leite (aprox. 120g, 90g de massa, 30g de chocolates branco e ao leite)",
     preco: 15.50,
-    estoque: 02,
+    estoque: 08,
     disponivel: true
   },
 
@@ -221,7 +221,7 @@ const CARDAPIO = [
     imagem: "imagens/Granmaltine.png",
     descricao: "Massa aerada com chocolate ao leite e muito Ovomaltine Cremoso (Aprox. 30g Ovomaltine Cremoso, 90g Massa)",
     preco: 15.50,
-    estoque: 03,
+    estoque: 08,
     disponivel: true
   },
     
@@ -232,7 +232,7 @@ const CARDAPIO = [
     imagem: "imagens/NinhocomNutella.png",
     descricao: "Massa com chocolate branco e chocolate ao leite, recheada com brigadeiro artesanal de Ninho e Nutella, decorado com coberturas de chocolate branco e blend (aprox. 15g de Brigadeiro de Ninho e 15g de Nutella, 90g de Massa; Decoração com aprox. 15g de Coberturas)",
     preco: 16.50,
-    estoque: 05,
+    estoque: 03,
     disponivel: true
   },
     
@@ -299,7 +299,7 @@ const CARDAPIO = [
     descricao: "Massa amanteigada com chocolate blend e chocolate M&M's (Aprox. 120g)",
     preco: 14.50,
     estoque: 02,
-    disponivel: true
+    disponivel: false
  },
 
  {
