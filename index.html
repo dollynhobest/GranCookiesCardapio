@@ -3,146 +3,253 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#2b170d">
-<meta name="description" content="Faça seu pedido de Gran Cookies pelo WhatsApp.">
-<title>Gran Cookies • Pedidos</title>
+<meta name="theme-color" content="#150a05">
+<title>Gran Cookies • Cardápio e pedidos</title>
+<meta name="description" content="Cookies recheados e bubble drinks da Gran Cookies. Escolha seus favoritos do dia e faça seu pedido pelo WhatsApp em poucos cliques.">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Gran Cookies">
+<meta property="og:title" content="Gran Cookies • Os melhores sabores de todo o universo">
+<meta property="og:description" content="Veja o cardápio do dia e peça pelo WhatsApp em poucos cliques.">
+<!-- Prévia do link (WhatsApp, Instagram): troque pelo endereço completo da imagem, ex.: https://SEU-USUARIO.github.io/SEU-REPOSITORIO/imagens/og-image.jpg -->
+<meta property="og:image" content="imagens/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="imagens/logo-640.webp" as="image">
+<script>try{if(sessionStorage.getItem("gc-splash"))document.documentElement.className+=" no-splash"}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="intro-active">
-<!-- Abertura da marca: desaparece suavemente e revela o cardápio. -->
-<div class="intro-splash" id="introSplash" aria-label="Gran Cookies" role="status">
-  <img src="imagens/gran-cookies-logo.webp" alt="Logo Gran Cookies" class="intro-logo">
+<body class="is-splash">
+
+<!-- Ícones (SVG reutilizável) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l-1.1 12H6.6L5.5 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1-5h14l1 5"/><path d="M4 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0"/><path d="M5 11.5V20h14v-8.5"/></symbol>
+    <symbol id="i-pix" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h3v3h-3zM20 14v6h-3"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6.5 12h.01M17.5 12h.01"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6L3 21z"/><path d="M9 9.2c0 3 2.6 5.6 5.6 5.6l1.4-1.5-2.1-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2.1L9 9.2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l.9 13h9.2l.9-13"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c.9 3.4 5 5.4 5 10a5 5 0 0 1-10 0c0-1.9.9-3.1 2-4 0 1.9.9 2.6 1.6 2.6C10.2 9.2 11 6.2 12 3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </defs>
+</svg>
+
+<!-- Abertura da marca (some sozinha, mesmo se o JavaScript falhar) -->
+<div class="splash" id="splash" aria-hidden="true">
+  <img class="splash-logo" src="imagens/logo-640.webp" alt="" width="320" height="320">
 </div>
 
-<div class="app">
-  <div class="top christmas-top">
-    <div class="brand">GRAN <span>COOKIES</span></div>
-    <div class="hero">
-      <h1>Um Natal mais<br>gostoso começa aqui.</h1>
-      <p>Cookies feitos para deixar sua época mais doce. Escolha seus favoritos e faça seu pedido!</p>
-    </div>
+<div id="app">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="Gran Cookies, ir para o início">
+      <img src="imagens/logo-160.webp" alt="" width="40" height="40">
+      <span>Gran Cookies</span>
+    </a>
+    <button class="cart-pill" type="button" data-action="open-cart" aria-label="Abrir seu pedido">
+      <svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>
+      <span class="cart-pill-label">Seu pedido</span>
+      <span class="cart-pill-count" id="cartCountTop" aria-live="polite">0</span>
+    </button>
+  </header>
 
-    <!-- Áudio controlado exclusivamente pela configuração em cardapio.js. -->
-    <audio id="backgroundMusic" preload="auto" aria-hidden="true"></audio>
-  </div>
-
-  <main class="section">
-    <div id="homePromo" class="home-promo" style="display:none"></div>
-    <div id="prepTimeNotice" class="prep-time-notice" role="status"></div>
-    <div class="section-title">
-      <h2>Cardápio do dia</h2>
-      <small id="countLabel"></small>
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1>Um Natal ainda mais gostoso começa aqui.</h1>
+        <p class="hero-sub">Celebre a época mais doce do ano com os sabores da Gran Cookies. Escolha seus favoritos e faça seu pedido pelo WhatsApp.</p>
+        <ul class="hero-facts">
+          <li id="prepTimeNotice" class="fact" role="status"></li>
+          <li id="homePromo" class="fact fact-promo" hidden></li>
+        </ul>
+      </div>
+      <img class="hero-badge" src="imagens/logo-640.webp" alt="Selo da Gran Cookies" width="320" height="320" decoding="async">
     </div>
-    <nav id="categoryNav" class="category-nav" aria-label="Categorias do cardápio"></nav>
+  </section>
+
+  <nav class="tabs" id="categoryNav" aria-label="Categorias do cardápio" hidden>
+    <div class="tabs-track" id="tabsTrack"></div>
+  </nav>
+
+  <main class="menu" id="menu">
+    <div class="menu-head">
+      <h2>Especial de Natal</h2>
+      <p id="countLabel"></p>
+    </div>
     <div id="products"></div>
   </main>
+
+  <footer class="foot">
+    <img src="imagens/logo-160.webp" alt="" width="56" height="56" loading="lazy">
+    <div class="foot-text">
+      <strong>Gran Cookies</strong>
+      <span>Pedidos pelo WhatsApp <a id="footWhats" href="#" rel="noopener">—</a></span>
+    </div>
+  </footer>
 </div>
 
-<div class="bottom">
-  <button class="cartbtn" onclick="openCart()">
-    <span>Ver pedido (<span id="cartCount">0</span>)</span>
-    <span id="cartTotal">R$ 0,00 ›</span>
+<!-- Barra flutuante do pedido -->
+<div class="cartbar" id="cartBar" hidden>
+  <button class="cartbar-btn" type="button" data-action="open-cart">
+    <span class="cartbar-count" id="cartCount">0</span>
+    <span class="cartbar-label">Ver pedido</span>
+    <span class="cartbar-total" id="cartTotal">R$ 0,00</span>
   </button>
 </div>
 
-<div class="overlay customization-overlay" id="customizationOverlay" onclick="backdrop(event,'customizationOverlay')">
-  <div class="sheet custom-sheet">
-    <div class="sheethead">
-      <h2 id="customizationTitle">Personalize seu produto</h2>
-      <button class="x" type="button" onclick="fecharPersonalizacao()" aria-label="Fechar">×</button>
-    </div>
-    <p id="customizationDescription" class="desc custom-description"></p>
-    <div id="customizationFields"></div>
-    <div class="custom-total">
-      <span>Valor desta unidade</span>
-      <strong id="customizationTotal">R$ 0,00</strong>
-    </div>
-    <button class="primary" type="button" onclick="confirmarPersonalizacao()">ADICIONAR AO PEDIDO</button>
-  </div>
-</div>
-
-<div class="overlay" id="cartOverlay" onclick="backdrop(event,'cartOverlay')">
-  <div class="sheet">
-    <div class="sheethead">
-      <h2>Seu pedido</h2>
-      <button class="x" onclick="closeModal('cartOverlay')">×</button>
-    </div>
-
-    <div id="cartLines"></div>
-
-    <div class="total">
-      <span>Total</span>
-      <span id="sheetTotal">R$ 0,00</span>
-    </div>
-    <div id="checkoutBreakdown" class="desc" style="font-size:13px;margin-top:-8px;margin-bottom:10px"></div>
-
-    <div class="field">
-      <label>Como você deseja receber?</label>
-      <div class="choice">
-        <button id="deliveryBtn" onclick="setMode('Entrega')">Entrega</button>
-        <button id="pickupBtn" onclick="setMode('Retirada')">Retirada</button>
-      </div>
-    </div>
-
-    <div id="deliveryFields">
-      <div class="field">
-        <label>Endereço</label>
-        <input id="address" placeholder="Rua, número, bairro">
-      </div>
-      <div class="field">
-        <label>Complemento</label>
-        <input id="complement" placeholder="Casa, apartamento, referência...">
-      </div>
-    </div>
-
-    <div id="schoolField" class="field" style="display:none">
-      <label>Será entrega em Escola?</label>
-      <div class="choice">
-        <button id="schoolNoBtn" onclick="setSchool(false)">Não</button>
-        <button id="schoolYesBtn" onclick="setSchool(true)">Sim</button>
-      </div>
-    </div>
-
-    <div id="freeDeliveryNotice" class="free-delivery" style="display:none">
-      Pedidos com 3 ou mais cookies em um raio de 1,5km tem ENTREGA GRATUITA
-    </div>
-
-    <div class="field">
-      <label>Forma de pagamento</label>
-      <div class="payment-grid">
-        <button id="pixBtn" onclick="setPayment('Pix')">Pix</button>
-        <button id="creditBtn" onclick="setPayment('Cartão de crédito')">Cartão de crédito</button>
-        <button id="debitBtn" onclick="setPayment('Cartão de débito')">Cartão de débito</button>
-        <button id="cashBtn" onclick="setPayment('Dinheiro')">Dinheiro</button>
-      </div>
-    </div>
-
-    <div id="changeField" class="field" style="display:none">
-      <label>Troco para quanto?</label>
-      <input id="changeFor" inputmode="decimal" placeholder="Ex.: R$ 50,00">
-    </div>
-
-    <div class="field">
-      <label>Seu nome</label>
-      <input id="customerName" placeholder="Como podemos te chamar?">
-    </div>
-
-    <div class="field">
-      <label>Seu WhatsApp</label>
-      <input id="customerPhone" inputmode="tel" placeholder="(16) 99999-9999">
-    </div>
-
-    <div class="field">
-      <label>Observações</label>
-      <textarea id="notes" placeholder="Ex.: troco para R$ 100, tocar a campainha..."></textarea>
-    </div>
-
-    <button class="primary" onclick="sendWhatsApp()">
-      ENVIAR PEDIDO PELO WHATSAPP
+<!-- Detalhe do produto + personalização -->
+<div class="overlay overlay-product" id="productOverlay" hidden>
+  <div class="dialog dialog-product" role="dialog" aria-modal="true" aria-labelledby="productTitle" tabindex="-1">
+    <button class="icon-btn dialog-x" type="button" data-action="close" aria-label="Fechar">
+      <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>
     </button>
+    <div class="dialog-scroll">
+      <div class="product-media" id="productMedia"></div>
+      <div class="product-body">
+        <div class="product-head">
+          <h2 id="productTitle"></h2>
+          <p class="product-price" id="productPrice"></p>
+        </div>
+        <p class="product-desc" id="productDesc"></p>
+        <div id="productStock"></div>
+        <div id="productGroups"></div>
+      </div>
+    </div>
+    <footer class="dialog-foot">
+      <div class="stepper stepper-lg" id="productStepper" role="group" aria-label="Quantidade">
+        <button type="button" data-action="product-dec" aria-label="Diminuir quantidade"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+        <output id="productQty">1</output>
+        <button type="button" data-action="product-inc" aria-label="Aumentar quantidade"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      </div>
+      <button class="btn btn-primary" id="productAdd" type="button" data-action="product-add">
+        <span id="productAddLabel">Adicionar</span>
+        <span class="btn-total" id="productTotal"></span>
+      </button>
+    </footer>
   </div>
 </div>
+
+<!-- Pedido e finalização -->
+<div class="overlay overlay-cart" id="cartOverlay" hidden>
+  <div class="dialog dialog-cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" tabindex="-1">
+    <header class="dialog-head">
+      <button class="icon-btn" id="cartBack" type="button" data-action="cart-back" aria-label="Voltar para os itens" hidden>
+        <svg class="ic" aria-hidden="true"><use href="#i-back"/></svg>
+      </button>
+      <h2 id="cartTitle">Seu pedido</h2>
+      <button class="icon-btn" type="button" data-action="close" aria-label="Fechar">
+        <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </header>
+
+    <div class="dialog-scroll" id="cartScroll">
+      <section id="cartStep1">
+        <div id="cartLines"></div>
+        <div id="freebie"></div>
+        <div class="breakdown" id="breakdown1"></div>
+      </section>
+
+      <form id="cartStep2" novalidate hidden autocomplete="on">
+        <fieldset class="group">
+          <legend>Como você deseja receber?</legend>
+          <div class="segmented" role="radiogroup" aria-label="Entrega ou retirada">
+            <button type="button" role="radio" id="deliveryBtn" data-action="set-mode" data-mode="Entrega" aria-checked="true">
+              <svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Entrega
+            </button>
+            <button type="button" role="radio" id="pickupBtn" data-action="set-mode" data-mode="Retirada" aria-checked="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-store"/></svg> Retirada
+            </button>
+          </div>
+        </fieldset>
+
+        <div id="deliveryFields">
+          <div class="field" data-field="address">
+            <label for="address">Endereço</label>
+            <input id="address" name="address" autocomplete="street-address" placeholder="Rua, número, bairro" enterkeyhint="next">
+            <p class="field-error" id="addressError" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="complement">Complemento <span class="optional">(opcional)</span></label>
+            <input id="complement" name="complement" placeholder="Casa, apartamento, referência..." enterkeyhint="next">
+          </div>
+          <div class="switch-row" id="schoolField">
+            <div>
+              <strong id="schoolLabel">Entrega em escola</strong>
+              <span>A entrega será feita em uma escola?</span>
+            </div>
+            <button class="switch" type="button" id="schoolSwitch" role="switch" aria-checked="false" aria-labelledby="schoolLabel" data-action="toggle-school"><i></i></button>
+          </div>
+        </div>
+
+        <fieldset class="group">
+          <legend>Forma de pagamento</legend>
+          <div class="pay-grid" role="radiogroup" aria-label="Forma de pagamento">
+            <button type="button" role="radio" id="pixBtn" data-action="set-pay" data-pay="Pix" aria-checked="true"><svg class="ic" aria-hidden="true"><use href="#i-pix"/></svg>Pix</button>
+            <button type="button" role="radio" id="creditBtn" data-action="set-pay" data-pay="Cartão de crédito" aria-checked="false"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>Cartão de crédito</button>
+            <button type="button" role="radio" id="debitBtn" data-action="set-pay" data-pay="Cartão de débito" aria-checked="false"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>Cartão de débito</button>
+            <button type="button" role="radio" id="cashBtn" data-action="set-pay" data-pay="Dinheiro" aria-checked="false"><svg class="ic" aria-hidden="true"><use href="#i-cash"/></svg>Dinheiro</button>
+          </div>
+        </fieldset>
+
+        <div class="field" id="changeField" data-field="changeFor" hidden>
+          <label for="changeFor">Troco para quanto?</label>
+          <input id="changeFor" name="changeFor" inputmode="decimal" placeholder="Ex.: R$ 50,00" autocomplete="off">
+          <button class="link-btn" type="button" data-action="no-change">Não preciso de troco</button>
+          <p class="field-error" id="changeForError" role="alert"></p>
+        </div>
+
+        <div class="field" data-field="name">
+          <label for="customerName">Seu nome</label>
+          <input id="customerName" name="name" autocomplete="name" placeholder="Como podemos te chamar?" enterkeyhint="next">
+          <p class="field-error" id="customerNameError" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="customerPhone">Seu WhatsApp <span class="optional">(opcional)</span></label>
+          <input id="customerPhone" name="tel" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(16) 99999-9999" maxlength="15" enterkeyhint="next">
+        </div>
+        <div class="field">
+          <label for="notes">Observações <span class="optional">(opcional)</span></label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Ex.: tocar a campainha, deixar na portaria..."></textarea>
+        </div>
+
+        <div id="freeNotice"></div>
+        <div class="breakdown" id="breakdown2"></div>
+      </form>
+    </div>
+
+    <footer class="dialog-foot dialog-foot-cart">
+      <div class="foot-total">
+        <span>Total</span>
+        <strong id="sheetTotal">R$ 0,00</strong>
+      </div>
+      <button class="btn btn-primary" id="cartNext" type="button" data-action="cart-next">
+        <span id="cartNextLabel">Continuar</span>
+      </button>
+    </footer>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<audio id="backgroundMusic" preload="none" aria-hidden="true"></audio>
+
+<noscript>
+  <div class="noscript">Para fazer seu pedido pelo cardápio, ative o JavaScript do navegador.</div>
+</noscript>
 
 <script src="cardapio.js"></script>
 <script src="script.js"></script>
