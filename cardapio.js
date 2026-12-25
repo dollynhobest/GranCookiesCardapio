@@ -144,7 +144,7 @@ const CARDAPIO = [
     imagem: "imagens/AlpinoBlack.png",
     descricao: "Massa especial de chocolate em pó e cacau black com pedaços de chocolate Alpino, recheada com Blend de chocolates nobre branco e ao leite (aprox. 120g, 90g de massa, 30g de chocolates branco e ao leite)",
     preco: 15.50,
-    estoque: 02,
+    estoque: 01,
     disponivel: true
   },
 
@@ -233,7 +233,7 @@ const CARDAPIO = [
     descricao: "Massa com chocolate branco e chocolate ao leite, recheada com brigadeiro artesanal de Ninho e Nutella, decorado com coberturas de chocolate branco e blend (aprox. 15g de Brigadeiro de Ninho e 15g de Nutella, 90g de Massa; Decoração com aprox. 15g de Coberturas)",
     preco: 16.50,
     estoque: 01,
-    disponivel: true
+    disponivel: false
   },
     
   {
