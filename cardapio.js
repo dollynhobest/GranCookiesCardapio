@@ -347,7 +347,7 @@ const CARDAPIO = [
           { id: "maracuja", nome: "Maracujá", preco: 0.00, disponivel: true },
           { id: "melancia", nome: "Melancia", preco: 0.00, disponivel: true },
           { id: "morango", nome: "Morango", preco: 0.00, disponivel: false },
-          { id: "pessego", nome: "Pêssego", preco: 0.00, disponivel: true },
+          { id: "pessego", nome: "Pêssego", preco: 0.00, disponivel: false },
           { id: "pinklemonade", nome: "Pink Lemonade", preco: 0.00, disponivel: true },
           { id: "kiwi", nome: "Kiwi", preco: 0.00, disponivel: false }
         ]
