@@ -227,8 +227,8 @@ const CARDAPIO = [
     imagem: "imagens/granmaltine.webp",
     descricao: "Massa aerada com chocolate ao leite e muito Ovomaltine Cremoso (Aprox. 30g Ovomaltine Cremoso, 90g Massa)",
     preco: 15.50,
-    estoque: 1,
-    disponivel: true
+    estoque: 8,
+    disponivel: false
   },
     
   {
