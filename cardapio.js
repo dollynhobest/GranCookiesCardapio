@@ -61,8 +61,8 @@ const CARDAPIO = [
     imagem: "imagens/ferrero-rocher.webp",
     descricao: "Massa especial Black com bastante chocolate ao leite, recheado com creme de avelã e avelãs tostadas laminadas, finalizado com um Ferrero Rocher no topo (aprox. 90g Massa e 30g Creme de Avelã)",
     preco: 19.50,
-    estoque: 1,
-    disponivel: false
+    estoque: 8,
+    disponivel: true
   },
 
     {
@@ -139,7 +139,7 @@ const CARDAPIO = [
     imagem: "imagens/smores.webp",
     descricao: "Massa amanteigada com chocolate ao leite, biscoito amanteigado e marshmallow artesanal (aprox. 120g)",
     preco: 14.50,
-    estoque: 4,
+    estoque: 2,
     disponivel: true
   },
 
@@ -150,7 +150,7 @@ const CARDAPIO = [
     imagem: "imagens/alpino-black.webp",
     descricao: "Massa especial de chocolate em pó e cacau black com pedaços de chocolate Alpino, recheada com Blend de chocolates nobre branco e ao leite (aprox. 120g, 90g de massa, 30g de chocolates branco e ao leite)",
     preco: 15.50,
-    estoque: 5,
+    estoque: 4,
     disponivel: true
   },
 
@@ -227,8 +227,8 @@ const CARDAPIO = [
     imagem: "imagens/granmaltine.webp",
     descricao: "Massa aerada com chocolate ao leite e muito Ovomaltine Cremoso (Aprox. 30g Ovomaltine Cremoso, 90g Massa)",
     preco: 15.50,
-    estoque: 8,
-    disponivel: false
+    estoque: 6,
+    disponivel: true
   },
     
   {
@@ -260,8 +260,8 @@ const CARDAPIO = [
     imagem: "imagens/oreo.webp",
     descricao: "Massa com chocolate nobre ao leite e pedaços de bolacha Oreo, recheado com uma ganache de baunilha e chocolate branco (aprox. 110g)",
     preco: 14.50,
-    estoque: 9,
-    disponivel: false
+    estoque: 7,
+    disponivel: true
   },
     
   {
@@ -282,7 +282,7 @@ const CARDAPIO = [
     imagem: "imagens/CaramelLotus.png",
     descricao: "Massa especial com manteiga clarificada e com chocolate branco, recheado com creme de Biscoito Lotus e ganache de caramelo e finalizado com um biscoito Lotus (Aprox. 90g de massa, 10g de creme de Biscoito Lotus, 10g de ganache de caramelo)",
     preco: 15.50,
-    estoque: 3,
+    estoque: 2,
     disponivel: true
  },
 
