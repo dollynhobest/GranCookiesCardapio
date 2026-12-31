@@ -150,7 +150,7 @@ const CARDAPIO = [
     imagem: "imagens/alpino-black.webp",
     descricao: "Massa especial de chocolate em pó e cacau black com pedaços de chocolate Alpino, recheada com Blend de chocolates nobre branco e ao leite (aprox. 120g, 90g de massa, 30g de chocolates branco e ao leite)",
     preco: 15.50,
-    estoque: 4,
+    estoque: 1,
     disponivel: true
   },
 
@@ -282,7 +282,7 @@ const CARDAPIO = [
     imagem: "imagens/CaramelLotus.png",
     descricao: "Massa especial com manteiga clarificada e com chocolate branco, recheado com creme de Biscoito Lotus e ganache de caramelo e finalizado com um biscoito Lotus (Aprox. 90g de massa, 10g de creme de Biscoito Lotus, 10g de ganache de caramelo)",
     preco: 15.50,
-    estoque: 2,
+    estoque: 1,
     disponivel: true
  },
 
