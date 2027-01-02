@@ -362,7 +362,7 @@ const CARDAPIO = [
         opcoes: [
           { id: "bb", nome: "Blueberry", preco: 0.00, disponivel: true },
           { id: "mor", nome: "Morango", preco: 0.00, disponivel: false },
-          { id: "mv", nome: "Maçã Verde", preco: 0.00, disponivel: false }
+          { id: "mv", nome: "Maçã Verde", preco: 0.00, disponivel: true }
         ]
       },
       {
@@ -398,7 +398,7 @@ const CARDAPIO = [
     descricao: "Milkshake com base de sorvete de flocos com baunilha, com morangos congelados e leite consensado, aprox. 500 ml",
     preco: 20.50,
     estoque: 09,
-    disponivel: true
+    disponivel: false
  },
 
   {
@@ -409,7 +409,7 @@ const CARDAPIO = [
     descricao: "Milkshake com base de sorvete de flocos e Nutella, Leite gelado e leite consensado, aprox. 500 ml",
     preco: 22.50,
     estoque: 09,
-    disponivel: true
+    disponivel: false
   
   },
     
