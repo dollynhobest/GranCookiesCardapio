@@ -151,7 +151,7 @@ const CARDAPIO = [
     descricao: "Massa especial de chocolate em pó e cacau black com pedaços de chocolate Alpino, recheada com Blend de chocolates nobre branco e ao leite (aprox. 120g, 90g de massa, 30g de chocolates branco e ao leite)",
     preco: 15.50,
     estoque: 1,
-    disponivel: true
+    disponivel: false
   },
 
   {
@@ -227,7 +227,7 @@ const CARDAPIO = [
     imagem: "imagens/granmaltine.webp",
     descricao: "Massa aerada com chocolate ao leite e muito Ovomaltine Cremoso (Aprox. 30g Ovomaltine Cremoso, 90g Massa)",
     preco: 15.50,
-    estoque: 6,
+    estoque: 5,
     disponivel: true
   },
     
@@ -260,7 +260,7 @@ const CARDAPIO = [
     imagem: "imagens/oreo.webp",
     descricao: "Massa com chocolate nobre ao leite e pedaços de bolacha Oreo, recheado com uma ganache de baunilha e chocolate branco (aprox. 110g)",
     preco: 14.50,
-    estoque: 7,
+    estoque: 4,
     disponivel: true
   },
     
@@ -306,7 +306,7 @@ const CARDAPIO = [
     descricao: "Massa amanteigada com chocolate blend e chocolate M&M's (Aprox. 120g)",
     preco: 14.50,
     estoque: 4,
-    disponivel: true
+    disponivel: false
  },
 
  {
